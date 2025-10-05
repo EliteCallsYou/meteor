@@ -49,6 +49,12 @@ export function ControlPanel({
         <RotateCcw className="w-4 h-4 mr-2" />
         Restart
       </Button>
+
+      <Button onClick={onRestart} variant="outline">
+        <a href="https://t.me/meteor_madness_bot">
+        Telegram
+        </a>
+      </Button>
     </div>
   );
 }
